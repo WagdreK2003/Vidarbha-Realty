@@ -1,0 +1,26 @@
+# Ignore node modules for backend and frontend
+node_modules/
+**/node_modules/
+
+# React build output
+frontend/build/
+
+# Uploaded files and runtime artifacts
+backend/uploads/
+
+# Environment files
+.env
+*.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
